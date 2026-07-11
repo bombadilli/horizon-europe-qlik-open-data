@@ -10,7 +10,8 @@ the European Commission R&I Proposals Qlik analytics application.
 - 0 failed call snapshots
 - Schema version 1
 
-Download the ZIP and its SHA-256 checksum from this repository's latest GitHub Release.
+Download [`horizon-europe-qlik-calls.zip`](horizon-europe-qlik-calls.zip) and its
+[`SHA-256 checksum`](horizon-europe-qlik-calls.zip.sha256) directly from this repository.
 The small [`latest.json`](latest.json) file provides machine-readable version metadata.
 
 ## Using The Data
@@ -46,5 +47,5 @@ Users remain responsible for respecting any page-specific notice and third-party
 ## Integrity And Versioning
 
 Verify the ZIP against `horizon-europe-qlik-calls.zip.sha256` before importing it.
-Releases are immutable and use dated tags such as `qlik-data-2026-07-11`. Live Qlik
-figures may change after a release, so always cite the release tag and generation date.
+Dataset versions use dated tags such as `qlik-data-2026-07-11`. Live Qlik figures may
+change after a release, so always cite the version tag and generation date.
