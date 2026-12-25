@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "programme": "HORIZON EUROPE",
+  "sourceUrl": "https://cordis.europa.eu/data/cordis-HORIZONprojects-json.zip",
+  "sourceLastModified": "Fri, 04 Dec 2026 14:29:40 GMT",
+  "sourceEtag": null,
+  "sourceContentLength": 148527276,
+  "generatedAt": "2026-12-25T11:26:26Z",
+  "file": "cordis-horizon-europe-consolidated.zip",
+  "bytes": 29273951,
+  "sha256": "da8b23c146ea3fc22e8f65cb94716f4e5e03e95a922cff58e0993ca862472ad4",
+  "counts": {
+    "projects": 24628,
+    "organizations": 152738,
+    "keywords": 53650,
+    "legalBases": 31673
+  }
+}
